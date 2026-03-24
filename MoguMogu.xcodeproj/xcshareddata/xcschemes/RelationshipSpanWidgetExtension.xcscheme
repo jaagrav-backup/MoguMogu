@@ -17,8 +17,8 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "5E6519FA2F725A4C0064BDF0"
-               BuildableName = "RelationshipSpanWidgetExtension.appex"
-               BlueprintName = "RelationshipSpanWidgetExtension"
+               BuildableName = "MoguMoguWidgetsExtension.appex"
+               BlueprintName = "MoguMoguWidgetsExtension"
                ReferencedContainer = "container:MoguMogu.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
@@ -63,8 +63,8 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "5E6519FA2F725A4C0064BDF0"
-            BuildableName = "RelationshipSpanWidgetExtension.appex"
-            BlueprintName = "RelationshipSpanWidgetExtension"
+            BuildableName = "MoguMoguWidgetsExtension.appex"
+            BlueprintName = "MoguMoguWidgetsExtension"
             ReferencedContainer = "container:MoguMogu.xcodeproj">
          </BuildableReference>
       </RemoteRunnable>

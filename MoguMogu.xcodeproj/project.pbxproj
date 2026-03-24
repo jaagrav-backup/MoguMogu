@@ -9,7 +9,7 @@
 /* Begin PBXBuildFile section */
 		5E6519FE2F725A4C0064BDF0 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5E6519FD2F725A4C0064BDF0 /* WidgetKit.framework */; };
 		5E651A002F725A4C0064BDF0 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5E6519FF2F725A4C0064BDF0 /* SwiftUI.framework */; };
-		5E651A112F725A4E0064BDF0 /* RelationshipSpanWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 5E6519FB2F725A4C0064BDF0 /* RelationshipSpanWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		5E651A112F725A4E0064BDF0 /* MoguMoguWidgetsExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 5E6519FB2F725A4C0064BDF0 /* MoguMoguWidgetsExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -29,7 +29,7 @@
 			dstPath = "";
 			dstSubfolderSpec = 13;
 			files = (
-				5E651A112F725A4E0064BDF0 /* RelationshipSpanWidgetExtension.appex in Embed Foundation Extensions */,
+				5E651A112F725A4E0064BDF0 /* MoguMoguWidgetsExtension.appex in Embed Foundation Extensions */,
 			);
 			name = "Embed Foundation Extensions";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -38,18 +38,18 @@
 
 /* Begin PBXFileReference section */
 		5E6519E72F72556A0064BDF0 /* MoguMogu.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MoguMogu.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		5E6519FB2F725A4C0064BDF0 /* RelationshipSpanWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = RelationshipSpanWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		5E6519FB2F725A4C0064BDF0 /* MoguMoguWidgetsExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = MoguMoguWidgetsExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		5E6519FD2F725A4C0064BDF0 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
 		5E6519FF2F725A4C0064BDF0 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		5E651A122F725A4E0064BDF0 /* Exceptions for "RelationshipSpanWidget" folder in "RelationshipSpanWidgetExtension" target */ = {
+		5E651A122F725A4E0064BDF0 /* Exceptions for "MoguMoguWidgets" folder in "MoguMoguWidgetsExtension" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
 			);
-			target = 5E6519FA2F725A4C0064BDF0 /* RelationshipSpanWidgetExtension */;
+			target = 5E6519FA2F725A4C0064BDF0 /* MoguMoguWidgetsExtension */;
 		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
@@ -59,12 +59,12 @@
 			path = MoguMogu;
 			sourceTree = "<group>";
 		};
-		5E651A012F725A4C0064BDF0 /* RelationshipSpanWidget */ = {
+		5E651A012F725A4C0064BDF0 /* MoguMoguWidgets */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
-				5E651A122F725A4E0064BDF0 /* Exceptions for "RelationshipSpanWidget" folder in "RelationshipSpanWidgetExtension" target */,
+				5E651A122F725A4E0064BDF0 /* Exceptions for "MoguMoguWidgets" folder in "MoguMoguWidgetsExtension" target */,
 			);
-			path = RelationshipSpanWidget;
+			path = MoguMoguWidgets;
 			sourceTree = "<group>";
 		};
 		5EE18E062F7270AC00DCA4C3 /* Common */ = {
@@ -99,7 +99,7 @@
 			children = (
 				5EE18E062F7270AC00DCA4C3 /* Common */,
 				5E6519E92F72556A0064BDF0 /* MoguMogu */,
-				5E651A012F725A4C0064BDF0 /* RelationshipSpanWidget */,
+				5E651A012F725A4C0064BDF0 /* MoguMoguWidgets */,
 				5E6519FC2F725A4C0064BDF0 /* Frameworks */,
 				5E6519E82F72556A0064BDF0 /* Products */,
 			);
@@ -109,7 +109,7 @@
 			isa = PBXGroup;
 			children = (
 				5E6519E72F72556A0064BDF0 /* MoguMogu.app */,
-				5E6519FB2F725A4C0064BDF0 /* RelationshipSpanWidgetExtension.appex */,
+				5E6519FB2F725A4C0064BDF0 /* MoguMoguWidgetsExtension.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -151,9 +151,9 @@
 			productReference = 5E6519E72F72556A0064BDF0 /* MoguMogu.app */;
 			productType = "com.apple.product-type.application";
 		};
-		5E6519FA2F725A4C0064BDF0 /* RelationshipSpanWidgetExtension */ = {
+		5E6519FA2F725A4C0064BDF0 /* MoguMoguWidgetsExtension */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 5E651A132F725A4E0064BDF0 /* Build configuration list for PBXNativeTarget "RelationshipSpanWidgetExtension" */;
+			buildConfigurationList = 5E651A132F725A4E0064BDF0 /* Build configuration list for PBXNativeTarget "MoguMoguWidgetsExtension" */;
 			buildPhases = (
 				5E6519F72F725A4C0064BDF0 /* Sources */,
 				5E6519F82F725A4C0064BDF0 /* Frameworks */,
@@ -164,14 +164,14 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				5E651A012F725A4C0064BDF0 /* RelationshipSpanWidget */,
+				5E651A012F725A4C0064BDF0 /* MoguMoguWidgets */,
 				5EE18E062F7270AC00DCA4C3 /* Common */,
 			);
-			name = RelationshipSpanWidgetExtension;
+			name = MoguMoguWidgetsExtension;
 			packageProductDependencies = (
 			);
 			productName = RelationshipSpanWidgetExtension;
-			productReference = 5E6519FB2F725A4C0064BDF0 /* RelationshipSpanWidgetExtension.appex */;
+			productReference = 5E6519FB2F725A4C0064BDF0 /* MoguMoguWidgetsExtension.appex */;
 			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
@@ -207,7 +207,7 @@
 			projectRoot = "";
 			targets = (
 				5E6519E62F72556A0064BDF0 /* MoguMogu */,
-				5E6519FA2F725A4C0064BDF0 /* RelationshipSpanWidgetExtension */,
+				5E6519FA2F725A4C0064BDF0 /* MoguMoguWidgetsExtension */,
 			);
 		};
 /* End PBXProject section */
@@ -249,7 +249,7 @@
 /* Begin PBXTargetDependency section */
 		5E651A102F725A4E0064BDF0 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 5E6519FA2F725A4C0064BDF0 /* RelationshipSpanWidgetExtension */;
+			target = 5E6519FA2F725A4C0064BDF0 /* MoguMoguWidgetsExtension */;
 			targetProxy = 5E651A0F2F725A4E0064BDF0 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
@@ -454,8 +454,8 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 89659343H8;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = RelationshipSpanWidget/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = RelationshipSpanWidget;
+				INFOPLIST_FILE = MoguMoguWidgets/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = MoguMoguWidgets;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -463,7 +463,7 @@
 					"@executable_path/../../Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.jaagrav.MoguMogu.RelationshipSpanWidget;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jaagrav.MoguMogu.MoguMoguWidgets;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
@@ -485,8 +485,8 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 89659343H8;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = RelationshipSpanWidget/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = RelationshipSpanWidget;
+				INFOPLIST_FILE = MoguMoguWidgets/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = MoguMoguWidgets;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -494,7 +494,7 @@
 					"@executable_path/../../Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.jaagrav.MoguMogu.RelationshipSpanWidget;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jaagrav.MoguMogu.MoguMoguWidgets;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
@@ -527,7 +527,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		5E651A132F725A4E0064BDF0 /* Build configuration list for PBXNativeTarget "RelationshipSpanWidgetExtension" */ = {
+		5E651A132F725A4E0064BDF0 /* Build configuration list for PBXNativeTarget "MoguMoguWidgetsExtension" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				5E651A142F725A4E0064BDF0 /* Debug */,
